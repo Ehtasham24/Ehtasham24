@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 188" width="920" height="188" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Ehtasham Azhar · Software Engineer</title>
+<desc id="desc">Karachi, Pakistan. I build Git tools and offline checkout software. A commit moves from dev to staging and live.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".24"><stop stop-color="#121820"/><stop offset="1" stop-color="#1c1320"/></linearGradient>
+ <radialGradient id="shine"><stop stop-color="#ed4563" stop-opacity=".15"/><stop offset="1" stop-color="#cf425a" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".9" fill="#e5e9ff" opacity=".17"/></pattern>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".38" stop-color="white"/></linearGradient>
+ <mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+ <clipPath id="round"><rect width="100%" height="100%" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<ellipse cx="772.8" cy="70" rx="240" ry="198" fill="url(#shine)"/>
+<g transform="translate(502 0)" mask="url(#mask)"><rect width="418" height="100%" fill="url(#grid)"/></g>
+<g font-size="14" font-family="monospace">
+  <path d="M568 95H928M634 44H930M673 146H930" fill="none" stroke="#eed8e5" stroke-opacity=".17" stroke-width="2"/>
+<circle cx="585" cy="95" r="4.2" fill="#211924" stroke="#7d6b7b" stroke-width="1.6"/><circle cx="650" cy="44" r="4.2" fill="#211924" stroke="#7d6b7b" stroke-width="1.6"/><circle cx="691" cy="146" r="4.2" fill="#211924" stroke="#7d6b7b" stroke-width="1.6"/><circle cx="896" cy="95" r="4.2" fill="#211924" stroke="#7d6b7b" stroke-width="1.6"/><circle cx="793" cy="95" r="4.2" fill="#211924" stroke="#7d6b7b" stroke-width="1.6"/><path d="M631 95 H650 C693 95 673 44 714 44 H770" fill="none" stroke="#70dec2" stroke-width="2.5" opacity=".78"/>
+<path d="M631 95 H650 C693 95 673 44 714 44 H770" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3.4" pathLength="100" stroke-dasharray="9 108" stroke-dashoffset="10" class="sweep" style="animation-delay:0.75s"/>
+<circle cx="770" cy="44" r="13" fill="#70dec2" opacity=".14"/>
+<circle cx="770" cy="44" r="9" fill="none" stroke="#70dec2" stroke-width="1.6" class="pulse" style="animation-delay:1.45s;transform-origin:770px 44px"/>
+<circle cx="770" cy="44" r="6.8" stroke="#70dec2" stroke-width="2" fill="#181720"/>
+<circle cx="770" cy="44" r="3.3" fill="#70dec2"/><rect x="785" y="32" width="74" height="23" rx="5" fill="#201722"/><text x="790" y="49" fill="#70dec2" font-weight="600">staging</text>
+<path d="M631 95 H684 C727 95 707 146 748 146 H810" fill="none" stroke="#bd9aff" stroke-width="2.5" opacity=".78"/>
+<path d="M631 95 H684 C727 95 707 146 748 146 H810" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3.4" pathLength="100" stroke-dasharray="9 108" stroke-dashoffset="10" class="sweep" style="animation-delay:1.27s"/>
+<circle cx="810" cy="146" r="13" fill="#bd9aff" opacity=".14"/>
+<circle cx="810" cy="146" r="9" fill="none" stroke="#bd9aff" stroke-width="1.6" class="pulse" style="animation-delay:1.97s;transform-origin:810px 146px"/>
+<circle cx="810" cy="146" r="6.8" stroke="#bd9aff" stroke-width="2" fill="#181720"/>
+<circle cx="810" cy="146" r="3.3" fill="#bd9aff"/><rect x="825" y="134" width="47" height="23" rx="5" fill="#201722"/><text x="830" y="151" fill="#bd9aff" font-weight="600">live</text>
+<path d="M558 95 H631" fill="none" stroke="#ff637e" stroke-width="2.5" opacity=".78"/>
+<path d="M558 95 H631" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3.4" pathLength="100" stroke-dasharray="9 108" stroke-dashoffset="10" class="sweep" style="animation-delay:0s"/>
+<circle cx="631" cy="95" r="13" fill="#ff637e" opacity=".14"/>
+<circle cx="631" cy="95" r="9" fill="none" stroke="#ff637e" stroke-width="1.6" class="pulse" style="animation-delay:0.7s;transform-origin:631px 95px"/>
+<circle cx="631" cy="95" r="6.8" stroke="#ff637e" stroke-width="2" fill="#181720"/>
+<circle cx="631" cy="95" r="3.3" fill="#ff637e"/><rect x="611" y="56" width="38" height="23" rx="5" fill="#201722"/><text x="616" y="73" fill="#ff637e" font-weight="600">dev</text>
+</g><g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="35" y="48" fill="#ff8195" font-size="14" font-weight="700" letter-spacing="1.4">SOFTWARE ENGINEER<tspan dx="14" fill="#adadbf" font-weight="500" letter-spacing=".4">Karachi, Pakistan</tspan></text>
+<text x="34" y="99" font-size="36" fill="#f7f9ff" font-weight="700" letter-spacing="-1">Muhammad Ehtasham Azhar</text>
+</g>
+<g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" transform="translate(35 141)">
+<text x="0" y="0" font-size="24" fill="#ff748b" font-weight="bold">›</text>
+<defs><clipPath id="reveal0"><rect class="type0" y="-26" width="440.2" height="32"/></clipPath></defs>
+<g transform="translate(21.6 0)" opacity="1" class="line0">
+<text x="0" y="0" fill="#dce3ed" textLength="434.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal0)">I built a Git client for cherry-picking.</text>
+<g class="tip0"><rect class="caret" x="438.2" y="-14.4" width="2.5" height="18" fill="#ff6e88"/></g></g>
+<defs><clipPath id="reveal1"><rect class="type1" y="-26" width="418.5" height="32"/></clipPath></defs>
+<g transform="translate(21.6 0)" opacity="0" class="line1">
+<text x="0" y="0" fill="#dce3ed" textLength="412.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal1)">I keep shop registers working offline.</text>
+<g class="tip1"><rect class="caret" x="416.5" y="-14.4" width="2.5" height="18" fill="#ff6e88"/></g></g>
+<defs><clipPath id="reveal2"><rect class="type2" y="-26" width="494.4" height="32"/></clipPath></defs>
+<g transform="translate(21.6 0)" opacity="0" class="line2">
+<text x="0" y="0" fill="#dce3ed" textLength="488.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal2)">I crash my POS app mid-sale to test recovery.</text>
+<g class="tip2"><rect class="caret" x="492.4" y="-14.4" width="2.5" height="18" fill="#ff6e88"/></g></g>
+</g></g><rect x=".5" y=".5" width="919" height="187" rx="13.5" stroke="#494052" stroke-opacity=".7" fill="none"/><style>
+@media (prefers-reduced-motion: no-preference){
+@keyframes sweep {0%{stroke-dashoffset:10}21%,100%{stroke-dashoffset:-101}}
+@keyframes pulse {0%{transform:scale(.75);opacity:.9}30%,100%{transform:scale(2.2);opacity:0}}
+@keyframes cursor {0%,45%{opacity:1}50%,100%{opacity:0}}
+.sweep{animation:sweep 4.1s ease-in-out infinite}
+.pulse{animation:pulse 4.1s ease-out infinite}
+.caret{animation:cursor 1s steps(1,end) infinite}
+
+@keyframes line0 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing0 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip0 {0%{transform:translateX(-434.2px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-434.2px)}}
+.line0{animation:line0 15s linear -16.45s infinite}
+.type0{animation:typing0 15s steps(40) -16.45s infinite}
+.tip0{animation:tip0 15s steps(40) -16.45s infinite}
+
+@keyframes line1 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing1 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip1 {0%{transform:translateX(-412.5px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-412.5px)}}
+.line1{animation:line1 15s linear -11.45s infinite}
+.type1{animation:typing1 15s steps(38) -11.45s infinite}
+.tip1{animation:tip1 15s steps(38) -11.45s infinite}
+
+@keyframes line2 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing2 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip2 {0%{transform:translateX(-488.4px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-488.4px)}}
+.line2{animation:line2 15s linear -6.449999999999999s infinite}
+.type2{animation:typing2 15s steps(45) -6.449999999999999s infinite}
+.tip2{animation:tip2 15s steps(45) -6.449999999999999s infinite}
+}
+</style></svg>

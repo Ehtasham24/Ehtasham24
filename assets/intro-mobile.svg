@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 156" width="460" height="156" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Ehtasham Azhar · Software Engineer</title>
+<desc id="desc">Karachi, Pakistan. I build Git tools and offline checkout software. A commit moves from dev to staging and live.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".24"><stop stop-color="#121820"/><stop offset="1" stop-color="#1c1320"/></linearGradient>
+ <radialGradient id="shine"><stop stop-color="#ed4563" stop-opacity=".15"/><stop offset="1" stop-color="#cf425a" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".9" fill="#e5e9ff" opacity=".17"/></pattern>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".38" stop-color="white"/></linearGradient>
+ <mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+ <clipPath id="round"><rect width="100%" height="100%" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<ellipse cx="386.4" cy="70" rx="240" ry="198" fill="url(#shine)"/>
+<g transform="translate(270 0)" mask="url(#mask)"><rect width="418" height="100%" fill="url(#grid)"/></g>
+<g stroke-width="2.5" fill="none"><path d="M338 30H460" stroke="#ff718a"/><path stroke="#70dec2" d="M373 30 Q384 30 390 23 T409 16H465"/><circle cx="364" cy="30" r="4" stroke="#ff718a" fill="#241827"/><circle cx="421" cy="16" r="4" fill="#241827" stroke="#70dec2"/><circle class="pulse" cx="421" cy="16" r="6" stroke="#70dec2" style="transform-origin:421px 16px"/></g><g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="21" y="34" fill="#ff8195" font-size="12" font-weight="700" letter-spacing="1.4">SOFTWARE ENGINEER<tspan dx="14" fill="#adadbf" font-weight="500" letter-spacing=".4">Karachi, Pakistan</tspan></text>
+<text x="20" y="79" font-size="28" fill="#f7f9ff" font-weight="700" letter-spacing="-1">Muhammad Ehtasham Azhar</text>
+</g>
+<g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" transform="translate(21 121)">
+<text x="0" y="0" font-size="20" fill="#ff748b" font-weight="bold">›</text>
+<defs><clipPath id="reveal0"><rect class="type0" y="-26" width="343.7" height="32"/></clipPath></defs>
+<g transform="translate(16.8 0)" opacity="1" class="line0">
+<text x="0" y="0" fill="#dce3ed" textLength="337.7" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal0)">I built a Git client for cherry-picking.</text>
+<g class="tip0"><rect class="caret" x="341.7" y="-11.200000000000001" width="2.5" height="14" fill="#ff6e88"/></g></g>
+<defs><clipPath id="reveal1"><rect class="type1" y="-26" width="326.8" height="32"/></clipPath></defs>
+<g transform="translate(16.8 0)" opacity="0" class="line1">
+<text x="0" y="0" fill="#dce3ed" textLength="320.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal1)">I keep shop registers working offline.</text>
+<g class="tip1"><rect class="caret" x="324.8" y="-11.200000000000001" width="2.5" height="14" fill="#ff6e88"/></g></g>
+<defs><clipPath id="reveal2"><rect class="type2" y="-26" width="385.9" height="32"/></clipPath></defs>
+<g transform="translate(16.8 0)" opacity="0" class="line2">
+<text x="0" y="0" fill="#dce3ed" textLength="379.9" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal2)">I crash my POS app mid-sale to test recovery.</text>
+<g class="tip2"><rect class="caret" x="383.9" y="-11.200000000000001" width="2.5" height="14" fill="#ff6e88"/></g></g>
+</g></g><rect x=".5" y=".5" width="459" height="155" rx="13.5" stroke="#494052" stroke-opacity=".7" fill="none"/><style>
+@media (prefers-reduced-motion: no-preference){
+@keyframes sweep {0%{stroke-dashoffset:10}21%,100%{stroke-dashoffset:-101}}
+@keyframes pulse {0%{transform:scale(.75);opacity:.9}30%,100%{transform:scale(2.2);opacity:0}}
+@keyframes cursor {0%,45%{opacity:1}50%,100%{opacity:0}}
+.sweep{animation:sweep 4.1s ease-in-out infinite}
+.pulse{animation:pulse 4.1s ease-out infinite}
+.caret{animation:cursor 1s steps(1,end) infinite}
+
+@keyframes line0 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing0 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip0 {0%{transform:translateX(-337.7px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-337.7px)}}
+.line0{animation:line0 15s linear -16.45s infinite}
+.type0{animation:typing0 15s steps(40) -16.45s infinite}
+.tip0{animation:tip0 15s steps(40) -16.45s infinite}
+
+@keyframes line1 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing1 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip1 {0%{transform:translateX(-320.8px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-320.8px)}}
+.line1{animation:line1 15s linear -11.45s infinite}
+.type1{animation:typing1 15s steps(38) -11.45s infinite}
+.tip1{animation:tip1 15s steps(38) -11.45s infinite}
+
+@keyframes line2 { 0%,32.7%{opacity:1}33%,100%{opacity:0}}
+@keyframes typing2 {0%{transform:scaleX(.001)}9%,30%{transform:scaleX(1)}32.95%,100%{transform:scaleX(.001)}}
+@keyframes tip2 {0%{transform:translateX(-379.9px)}9%,30%{transform:translateX(0px)}32.95%,100%{transform:translateX(-379.9px)}}
+.line2{animation:line2 15s linear -6.449999999999999s infinite}
+.type2{animation:typing2 15s steps(45) -6.449999999999999s infinite}
+.tip2{animation:tip2 15s steps(45) -6.449999999999999s infinite}
+}
+</style></svg>
