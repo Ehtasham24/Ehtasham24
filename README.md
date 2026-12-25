@@ -1,124 +1,34 @@
-<div align="center">
-
 # Muhammad Ehtasham Azhar
 
-<a href="https://github.com/Ehtasham24"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E11D48&center=true&vCenter=true&width=620&lines=Software+Engineer;I+find+the+real+bottleneck+before+writing+the+fix;Feedback-driven%2C+robust+solutions;System+design+enthusiast" alt="Typing intro"/></a>
+I’m a software engineer in Karachi, Pakistan. I build [Cherry Spot](https://github.com/Ehtasham24/cherrySpot-releases) to move fixes between Git branches and [POS](https://github.com/Ehtasham24/POS) to keep shops selling when the internet goes down.
 
-<a href="https://www.linkedin.com/in/muhammad-ehtasham-909204126/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:muhammad.ehtasham.azhar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Karachi,_Pakistan-30363D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+[LinkedIn](https://www.linkedin.com/in/muhammad-ehtasham-909204126/) · [Email](mailto:muhammad.ehtasham.azhar@gmail.com) · Open to collaboration
 
-</div>
+## 🍒 [Cherry Spot](https://github.com/Ehtasham24/cherrySpot-releases)
 
-<br/>
+**[45+ releases](https://github.com/Ehtasham24/cherrySpot-releases/releases) · 1,800+ downloads** · `Rust` `Tauri` `TypeScript`
 
-> **I solve real problems, not invented ones.** Before writing a line of code, I find where a system actually breaks (the loophole, the bottleneck, the step people quietly work around), then let real feedback shape a fix that holds up.
+**One fix needs to reach two branches. Only one requires review.**
 
-<p align="center"><b>🍒 1,800+ downloads</b> of Cherry Spot &nbsp;·&nbsp; <b>40+ releases</b> shipped &nbsp;·&nbsp; <b>Open to collaboration</b></p>
+Find the commits by ticket ID and select both branches in Cherry Spot. The desktop app shows you what will happen on each branch, then cherry-picks the fix onto `staging` and opens a pull request for `live`.
 
-<br/>
+[Download for Windows or Linux](https://github.com/Ehtasham24/cherrySpot-releases/releases/latest) · [Features](https://github.com/Ehtasham24/cherrySpot-releases#features)
 
-## 🧭 How I Work
+![Cherry Spot filtering the POS commit history by author and date, with the selected change visible in the diff](https://raw.githubusercontent.com/Ehtasham24/cherrySpot-releases/f9644d796f3fea318449085b9c83ce16bb3a2bab/assets/screenshots/author-date-filter.png)
 
-| 🔍 Pinpoint | 🧪 Validate | 🛠️ Build | 🔁 Refine |
-|:---|:---|:---|:---|
-| Trace the issue to its root cause instead of treating symptoms. | Confirm it's a real problem worth solving before investing in it. | Choose the tools that fit the problem, not the other way around. | Ship, measure and listen. Feedback decides the next iteration. |
+*Using Cherry Spot to review [my storage quota fix in POS](https://github.com/Ehtasham24/POS/commit/0ec50b912f4e6d962172bec2865786c31619ca6d).*
 
-<br/>
+## [POS](https://github.com/Ehtasham24/POS) · Offline-first checkout
 
-## 🍒 Featured Project — Cherry Spot
+`Node.js` `PostgreSQL` `React`
 
-<a href="https://github.com/Ehtasham24/cherrySpot-releases/releases/latest"><img src="https://img.shields.io/github/downloads/Ehtasham24/cherrySpot-releases/total?style=for-the-badge&label=Downloads&color=e11d48" alt="Downloads"/></a>
-<a href="https://github.com/Ehtasham24/cherrySpot-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Ehtasham24/cherrySpot-releases?style=for-the-badge&label=Latest&color=30363D" alt="Latest release"/></a>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+**What happens when two offline registers sell the last item?**
 
-A desktop app that turns Git cherry-picking from a chore into a few clicks.
+Both registers show `0` locally. Syncing those counts would hide the shortage, so I designed each register to send its change in stock. The server records both sales and every register shows `−1` after sync.
 
-| | |
-|:---|:---|
-| **The problem** | Finding the right commits means scrolling through long logs and copying hashes, and conflicts get untangled by hand. Slow and easy to get wrong. |
-| **The solution** | Search commits, pick them across branches, and resolve conflicts with a built-in 3-way merge tool and reflog explorer. |
-| **The result** | **1,800+ downloads** across 40+ releases, each one shaped by user feedback. Signed installers with auto-updates for Windows and Linux. |
-| **Built with** | Rust · Tauri · TypeScript |
+[Sync logic](https://github.com/Ehtasham24/POS/blob/6f8abae0d47a50996bdf2785c33ec84225865326/ExpressBackend/Sevices/syncService.js#L234-L257) · [Two-register test](https://github.com/Ehtasham24/POS/blob/6f8abae0d47a50996bdf2785c33ec84225865326/device/scripts/sync-test.js#L134-L141) · [Recovery test](https://github.com/Ehtasham24/POS/blob/6f8abae0d47a50996bdf2785c33ec84225865326/device/scripts/sync-test.js#L162-L170)
 
-<p><a href="https://github.com/Ehtasham24/cherrySpot-releases/releases/latest"><b>⬇️ Download the latest version →</b></a></p>
+## Other projects
 
-<br/>
-
-## 🚀 More Problems I've Solved
-
-| Project | Problem → Solution | Built with |
-|:---|:---|:---|
-| **[POS](https://github.com/Ehtasham24/POS)** | Shops lose sales when the internet drops → multi-tenant point-of-sale with offline registers, tenant isolation and a Windows installer. | Node.js · Express · React · Nginx |
-| **[PropChain](https://github.com/Ehtasham24/PropChain)** | Property deals rely on middlemen and editable records → a marketplace where ownership history lives on Ethereum. | Solidity · Next.js · NestJS · MongoDB |
-| **[MediChain](https://github.com/Ehtasham24/MediChain)** | Counterfeit medicine slips through opaque supply chains → manufacturer and distributor portals that record every handoff on-chain. | Solidity · React · Node.js |
-| **[Express-Boilerplate](https://github.com/Ehtasham24/Express-Boilerplate)** | Every new API repeats the same setup and error-handling boilerplate → a production-ready Express 5 starter with MVC structure, centralized errors and versioned routes. | Node.js · Express · MongoDB |
-
-<br/>
-
-## 🏗️ Currently Exploring
-
-An avid learner of **system design**, always exploring new horizons in the field:
-
-`Distributed systems` · `Caching strategies` · `Message queues` · `Consistency & replication` · `Scalable API design`
-
-<br/>
-
-## 💻 Tools I Reach For
-
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend & Desktop</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data & Infra</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 📊 Languages I Ship In
-
-<div align="center">
-  <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ehtasham24&layout=compact&langs_count=6&hide=css,scss,html,plpgsql,kotlin&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=e11d48" alt="Most used languages"/>
-</div>
-
-
-<br/>
-
-<div align="center">
-  <sub>Got a bottleneck worth solving? <a href="https://www.linkedin.com/in/muhammad-ehtasham-909204126/">Let's talk.</a></sub>
-</div>
+- **[PropChain](https://github.com/Ehtasham24/PropChain)** · A real estate prototype where one [Solidity transaction](https://github.com/Ehtasham24/PropChain/blob/62da10abd85b56bfebde69ab732c14a677f75cb8/contracts/RealEstate.sol#L555-L576) pays the seller and updates the ownership history.
+- **[MediChain](https://github.com/Ehtasham24/MediChain)** · A medicine supply chain prototype with [contract tests](https://github.com/Ehtasham24/MediChain/blob/c99ab7957bac8b3caaf8b336d32eb3af53a4de16/test/Medisecure.test.js#L63-L110) for orders that exceed available stock.
